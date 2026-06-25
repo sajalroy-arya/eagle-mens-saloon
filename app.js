@@ -298,7 +298,7 @@ selectServiceButtons.forEach(btn => {
     // Highlight the form group temporarily
     const targetGroup = mainServiceSelect.closest('.form-group');
     if (targetGroup) {
-      targetGroup.style.boxShadow = '0 0 15px var(--gold-primary)';
+      targetGroup.style.boxShadow = '0 0 15px var(--blue-accent)';
       setTimeout(() => {
         targetGroup.style.boxShadow = 'none';
       }, 1500);
